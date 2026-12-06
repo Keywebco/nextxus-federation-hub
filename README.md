@@ -6,7 +6,7 @@ This repo holds the static frontend. A Python/FastAPI backend (in `backend/`) po
 
 ## Live
 
-https://nextxus.org
+https://next-xus.net/nextxus-org-sovereign/
 
 ## What's here
 
@@ -27,4 +27,4 @@ Frontend is static HTML — edit directly. Backend deploys to Render.com as a Py
 
 ---
 
-Part of the [NextXus Federation](https://keywebco.github.io).
+Part of the [NextXus Federation](https://next-xus.net/).
